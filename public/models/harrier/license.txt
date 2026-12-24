@@ -1,0 +1,11 @@
+Model Information:
+* title:	Low poly AV-8B Harrier II
+* source:	https://sketchfab.com/3d-models/low-poly-av-8b-harrier-ii-de581a7b541c4ae29e73557e054d4b68
+* author:	SIpriv (https://sketchfab.com/S1Priv)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Low poly AV-8B Harrier II" (https://sketchfab.com/3d-models/low-poly-av-8b-harrier-ii-de581a7b541c4ae29e73557e054d4b68) by SIpriv (https://sketchfab.com/S1Priv) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
